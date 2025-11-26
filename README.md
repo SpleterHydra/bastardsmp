@@ -1,0 +1,2 @@
+# bastardsmp
+Bastard SMP Website
